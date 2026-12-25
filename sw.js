@@ -1,7 +1,7 @@
 /* PK Smart Attendance – Service Worker
  * Cache เฉพาะ Static Assets ของแอป (same-origin) — ไม่ Cache ข้อมูลบุคลากร พิกัด รายงาน หรือคำขอ API ใด ๆ
  * ไม่มีการลงเวลาแบบ Offline: คำขอไปยัง Supabase ไม่ผ่าน Service Worker cache */
-const VERSION = '1.0.1+b2f5b24';
+const VERSION = '1.0.1+f6c5c69';
 const CACHE = `pksa-vip-static-${VERSION}`;
 const SCOPE = self.registration.scope;
 const STATIC_RE = /\.(?:js|css|woff2?|ttf|png|svg|webp|ico|webmanifest)$/i;
