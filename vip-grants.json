@@ -89,6 +89,22 @@
       "issued_at": "2026-12-26T08:00:11.711Z",
       "expires_at": "2027-01-25T08:00:11.711Z",
       "revoked_at": null
+    },
+    {
+      "id": "G12",
+      "label": "VIP-11",
+      "code_sha256": "584be767c2309923d72a2dd76f92c79d14dfdd28828be520e70c55070b2dea48",
+      "issued_at": "2026-12-26T11:50:17.005Z",
+      "expires_at": "2027-01-25T11:50:17.005Z",
+      "revoked_at": null
+    },
+    {
+      "id": "G13",
+      "label": "VIP-12",
+      "code_sha256": "5611daa3474d474751cfddf025d45e60b5f134d87db83d7b38852035d1ca1b56",
+      "issued_at": "2026-12-26T11:50:17.041Z",
+      "expires_at": "2027-01-25T11:50:17.041Z",
+      "revoked_at": null
     }
   ]
 }
