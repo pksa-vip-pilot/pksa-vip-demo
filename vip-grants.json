@@ -9,6 +9,86 @@
       "issued_at": "2026-12-22T23:45:20.246Z",
       "expires_at": "2027-01-21T23:45:20.246Z",
       "revoked_at": null
+    },
+    {
+      "id": "G02",
+      "label": "VIP-01",
+      "code_sha256": "5029fb3e479a1f132d3fc9095b02024292b92515c087b15ff3bce7ffd3f1417c",
+      "issued_at": "2026-12-26T08:00:11.374Z",
+      "expires_at": "2027-01-25T08:00:11.374Z",
+      "revoked_at": null
+    },
+    {
+      "id": "G03",
+      "label": "VIP-02",
+      "code_sha256": "b2a740b09391262530663fb42511b62594ab9b24f8d80278812b6f752343a752",
+      "issued_at": "2026-12-26T08:00:11.416Z",
+      "expires_at": "2027-01-25T08:00:11.416Z",
+      "revoked_at": null
+    },
+    {
+      "id": "G04",
+      "label": "VIP-03",
+      "code_sha256": "d53fdc673dce4cebc04dcd82b493fef5bc8e3b8db3f67ac3589738869f5d9a13",
+      "issued_at": "2026-12-26T08:00:11.458Z",
+      "expires_at": "2027-01-25T08:00:11.458Z",
+      "revoked_at": null
+    },
+    {
+      "id": "G05",
+      "label": "VIP-04",
+      "code_sha256": "9a8a9d93fe4859b3678d9f09d9bc7a650c6a2aa154beb9790c9ac00b1eacb039",
+      "issued_at": "2026-12-26T08:00:11.496Z",
+      "expires_at": "2027-01-25T08:00:11.496Z",
+      "revoked_at": null
+    },
+    {
+      "id": "G06",
+      "label": "VIP-05",
+      "code_sha256": "4457c2d6d34248ec271f36cc8922df2b1654b2d24c59eb7ce6c08fd5e90208d0",
+      "issued_at": "2026-12-26T08:00:11.535Z",
+      "expires_at": "2027-01-25T08:00:11.535Z",
+      "revoked_at": null
+    },
+    {
+      "id": "G07",
+      "label": "VIP-06",
+      "code_sha256": "a77867a931d8d92da8d5b4a923e532c477f4f8ba64ae865c81cb6f312baae7e8",
+      "issued_at": "2026-12-26T08:00:11.570Z",
+      "expires_at": "2027-01-25T08:00:11.570Z",
+      "revoked_at": null
+    },
+    {
+      "id": "G08",
+      "label": "VIP-07",
+      "code_sha256": "fe098c79fcb5562050e3287a3e2117b120e5ea85762e0ea6765bb2152eb75e7d",
+      "issued_at": "2026-12-26T08:00:11.604Z",
+      "expires_at": "2027-01-25T08:00:11.604Z",
+      "revoked_at": null
+    },
+    {
+      "id": "G09",
+      "label": "VIP-08",
+      "code_sha256": "ada9642539461642a8fd54f9a752717bf4d1f6cf6f40db9f6a3616872fe773e2",
+      "issued_at": "2026-12-26T08:00:11.641Z",
+      "expires_at": "2027-01-25T08:00:11.641Z",
+      "revoked_at": null
+    },
+    {
+      "id": "G10",
+      "label": "VIP-09",
+      "code_sha256": "d2f9f6d5b6b60dd81b9f9807e238981fb4b4d4ac63a5728e5435202db37171af",
+      "issued_at": "2026-12-26T08:00:11.677Z",
+      "expires_at": "2027-01-25T08:00:11.677Z",
+      "revoked_at": null
+    },
+    {
+      "id": "G11",
+      "label": "VIP-10",
+      "code_sha256": "9056541a27c6c3c0aa6e1962d66ec5903f1ce736297c382abca2cd5aa1387776",
+      "issued_at": "2026-12-26T08:00:11.711Z",
+      "expires_at": "2027-01-25T08:00:11.711Z",
+      "revoked_at": null
     }
   ]
 }
